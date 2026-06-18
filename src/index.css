@@ -1,0 +1,109 @@
+@import "tailwindcss";
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #0f0f1a;
+  color: #e2e8f0;
+  font-family: system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.type-fire { background-color: #FF6B35; }
+.type-water { background-color: #4FC3F7; }
+.type-grass { background-color: #3CB34A; }
+.type-electric { background-color: #F7C948; }
+.type-psychic { background-color: #EC407A; }
+.type-ice { background-color: #54D8C1; }
+.type-dragon { background-color: #7E57C2; }
+.type-dark { background-color: #5D4037; }
+.type-fairy { background-color: #F06292; }
+.type-normal { background-color: #9E9E9E; }
+.type-fighting { background-color: #C62828; }
+.type-flying { background-color: #5C9FD6; }
+.type-poison { background-color: #AB47BC; }
+.type-ground { background-color: #C8943A; }
+.type-rock { background-color: #8D6E63; }
+.type-bug { background-color: #7CB342; }
+.type-ghost { background-color: #5C6BC0; }
+.type-steel { background-color: #78909C; }
+.type-stellar { background-color: #A8A8A8; }
+.type-unknown { background-color: #68A090; }
+
+.stat-bar-fill {
+  transition: width 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.pokemon-card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  cursor: pointer;
+}
+
+.pokemon-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #1a1a2e;
+}
+::-webkit-scrollbar-thumb {
+  background: #e53e3e;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #fc5555;
+}
+
+@keyframes pokeball-spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.pokeball-spin {
+  animation: pokeball-spin 1s linear infinite;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.fade-in {
+  animation: fadeIn 0.3s ease-out;
+}
+
+@keyframes slideIn {
+  from { opacity: 0; transform: translateX(-20px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+.slide-in {
+  animation: slideIn 0.4s ease-out;
+}
+
+.evo-arrow {
+  color: #e53e3e;
+  font-size: 2rem;
+}
+
+.glass {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.bg-pokered { background-color: #e53e3e; }
+.text-pokered { color: #e53e3e; }
+.border-pokered { border-color: #e53e3e; }
